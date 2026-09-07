@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX 设计"
+  short_description: "用设计价值观与原则设计、评审清晰可控的界面体验"
+  default_prompt: "Use $ui-ux-design to design or review this interface with design values and principles (proximity, alignment, contrast, repetition, direct manipulation, stay on page, invitation, transition, reaction)."
